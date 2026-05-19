@@ -1,0 +1,15 @@
+<div
+     class="absolute top-2 right-2 z-10 flex flex-col gap-2 rounded-md bg-surface-container-highest p-2 **:text-on-surface">
+    <p>Width: {{ width() }}</p>
+    <p>Height: {{ height() }}</p>
+    <p>MaxIter: {{ settings().maxIter }}</p>
+    <p>Render Time: {{ renderTime() }}ms</p>
+</div>
+<canvas #canvas
+        class="absolute"
+        [width]="width()"
+        [height]="height()"
+        (click)="rerender()"
+        (wheel)="zoom($event)">
+    <p>Canvas not available</p>
+</canvas>

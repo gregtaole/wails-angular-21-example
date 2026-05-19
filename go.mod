@@ -1,4 +1,4 @@
-module changeme
+module fractals
 
 go 1.25.0
 

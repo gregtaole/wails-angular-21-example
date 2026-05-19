@@ -1,0 +1,23 @@
+{
+  "[typescript]": {
+    "editor.defaultFormatter": "dprint.dprint",
+    "editor.insertSpaces": true,
+    "editor.tabSize": 2,
+  },
+  "[html]": {
+    "editor.defaultFormatter": "vscode.html-language-features",
+    "editor.tabSize": 4,
+  },
+  "[json]": {
+    "editor.defaultFormatter": "dprint.dprint",
+    "editor.tabSize": 2
+  },
+  "html.format.wrapAttributes": "force-aligned",
+  "editor.formatOnSave": true,
+  "yaml.schemas": {
+    "https://www.schemastore.org/sqlc-2.0.json": "file:///home/gregory/Documents/programming/monorepo/personal/go-ts-apps/apps/opds-server/sqlc.yml"
+  },
+  "[css]": {
+    "editor.defaultFormatter": "dprint.dprint",
+  }
+}
