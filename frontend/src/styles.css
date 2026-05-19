@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+@theme {
+  --color-*: initial;
+
+  --color-primary: rgb(147 208 222);
+  --color-surface-tint: rgb(147 208 222);
+  --color-on-primary: rgb(0 54 63);
+  --color-primary-container: rgb(0 70 81);
+  --color-on-primary-container: rgb(160 222 236);
+  --color-secondary: rgb(179 203 208);
+  --color-on-secondary: rgb(30 52 56);
+  --color-secondary-container: rgb(43 64 69);
+  --color-on-secondary-container: rgb(189 213 219);
+  --color-tertiary: rgb(220 187 237);
+  --color-on-tertiary: rgb(63 38 78);
+  --color-tertiary-container: rgb(79 54 95);
+  --color-on-tertiary-container: rgb(235 201 252);
+  --color-error: rgb(255 180 171);
+  --color-on-error: rgb(105 0 5);
+  --color-error-container: rgb(147 0 10);
+  --color-on-error-container: rgb(255 218 214);
+  --color-background: rgb(17 20 21);
+  --color-on-background: rgb(225 227 227);
+  --color-surface: rgb(17 20 21);
+  --color-on-surface: rgb(225 227 227);
+  --color-surface-variant: rgb(64 72 74);
+  --color-on-surface-variant: rgb(191 200 202);
+  --color-outline: rgb(137 146 149);
+  --color-outline-variant: rgb(64 72 74);
+  --color-shadow: rgb(0 0 0);
+  --color-scrim: rgb(0 0 0);
+  --color-inverse-surface: rgb(225 227 227);
+  --color-inverse-on-surface: rgb(46 49 50);
+  --color-inverse-primary: rgb(37 103 115);
+  --color-primary-fixed: rgb(174 237 251);
+  --color-on-primary-fixed: rgb(0 31 37);
+  --color-primary-fixed-dim: rgb(147 208 222);
+  --color-on-primary-fixed-variant: rgb(0 78 90);
+  --color-secondary-fixed: rgb(207 231 237);
+  --color-on-secondary-fixed: rgb(7 31 35);
+  --color-secondary-fixed-dim: rgb(179 203 208);
+  --color-on-secondary-fixed-variant: rgb(52 74 79);
+  --color-tertiary-fixed: rgb(244 218 255);
+  --color-on-tertiary-fixed: rgb(40 16 56);
+  --color-tertiary-fixed-dim: rgb(220 187 237);
+  --color-on-tertiary-fixed-variant: rgb(86 60 102);
+  --color-surface-dim: rgb(17 20 21);
+  --color-surface-bright: rgb(55 58 58);
+  --color-surface-container-lowest: rgb(12 15 15);
+  --color-surface-container-low: rgb(25 28 29);
+  --color-surface-container: rgb(29 32 33);
+  --color-surface-container-high: rgb(39 42 43);
+  --color-surface-container-highest: rgb(50 53 54);
+}
+
+@utility grid-tpl-* {
+  grid-template: --value(--grid-tpl-*);
+}
+
+@utility grid-area-* {
+  grid-area: --value([*]);
+
+  grid-area: --value(--grid-area-*);
+}
+
+@font-face {
+  font-family: "Material Symbols Outlined";
+  font-style: normal;
+  src: url(../public/fonts/mat_symbols.ttf) format("truetype") tech(variations);
+}
+
+.mat-symbol {
+  font-family: "Material Symbols Outlined";
+  font-weight: normal;
+  font-style: normal;
+  font-size: 24px;
+  display: inline-block;
+  line-height: 1;
+  text-transform: none;
+  letter-spacing: normal;
+  word-wrap: normal;
+  white-space: nowrap;
+  direction: ltr;
+}
